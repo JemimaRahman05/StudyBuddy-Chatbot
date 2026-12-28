@@ -1,11 +1,14 @@
-# Project: Study Buddy Chatbot
-# Project Objective:
+# Study Buddy Chatbot
+
+## Overview
+
 Study Buddy is an AI study assistant built with LangChain and Streamlit. A student can ask any Math, English or Science question. The chatbot finds the subject, sends the question to the right "subject teacher", and returns the answer together with a short summary and keywords in a fixed structured format.
 
-# Project Structure:
+## Project structure
+
 ![Description](ProjectStructure.png)
 
-# Workflow
+## Workflow
 
 ```
 Student's asked question
@@ -87,6 +90,8 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
+
+3. Copy `.env.example` to `.env` and set `GROQ_API_KEY`
 
 ## Run
 
